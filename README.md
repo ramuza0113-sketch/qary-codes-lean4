@@ -1,6 +1,7 @@
 # Conditioned Quadruple Semidefinite Hierarchies, Mixed-Alphabet Constant-Composition Cutting Planes, and Exact Rational Upper Bounds for Nonbinary Error-Correcting Codes
 
-**Author**: Katsutoshi Hashimoto (Independent Researcher, Kyoto, Japan; ORCID: [`0009-0009-8292-5085`](https://orcid.org/0009-0009-8292-5085))
+**Author**: Katsutoshi Hashimoto (Independent Researcher, Kyoto, Japan; ORCID: [`0009-0009-8292-5085`](https://orcid.org/0009-0009-8292-5085))  
+**Zenodo Preprint DOI**: [`10.5281/zenodo.24912280`](https://doi.org/10.5281/zenodo.24912280) | **Zenodo Software & Certificates DOI (`v1.0.0`)**: [`10.5281/zenodo.24912240`](https://doi.org/10.5281/zenodo.24912240)
 
 This repository contains the complete pure-kernel **Lean 4** (`v4.35.0`) formalization, compressed zero-floating-point rational conic-dual certificates (`certificates/*.json.xz`), standalone zero-dependency rational verifier (`verify_all_certificates.py`), and hierarchy construction scripts for nonbinary error-correcting codes $A_q(n, d)$ ($q \in \{3, 4, 5\}$).
 

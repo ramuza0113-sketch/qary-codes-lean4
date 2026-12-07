@@ -7,32 +7,31 @@ on:
     branches: [ main ]
 
 jobs:
-  verify:
+  verify-stdlib-certificates:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: Verify All 8 Primitive Exact Rational Certificates (Zero Float, Zero External Deps)
         run: python verify_all_certificates.py
 
-      - name: Install elan and Build Lean 4 Formalization (134 Declarations, 0 sorry, 0 native_decide)
-        uses: leanprover/lean-action@v1
-        with:
-          project-root: lean4
-          auto-config: false
-          use-github-cache: true
-
-      - name: Audit Axioms Across All 134 Lean 4 Declarations
+  verify-lean4-kernel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan and Lean 4 Toolchain
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build ExactSDPCert and Audit All 134 Declarations (0 sorry, 0 native_decide)
         working-directory: lean4
         run: |
-          ~/.elan/bin/lake env lean scripts/verify_axioms.lean > axioms_out.txt
-          cat axioms_out.txt
-          if grep -E "sorryAx|ofReduceBool" axioms_out.txt; then
+          lake build
+          OUT=$(lake env lean scripts/verify_axioms.lean)
+          echo "$OUT"
+          if echo "$OUT" | grep -qE "sorryAx|ofReduceBool"; then
             echo "ERROR: Forbidden axiom detected!"
             exit 1
           fi
