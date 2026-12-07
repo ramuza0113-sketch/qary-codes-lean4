@@ -1,0 +1,178 @@
+[
+  {
+    "q": 3,
+    "n": 4,
+    "d": 3,
+    "lb": 9,
+    "best_known_ub": 9,
+    "levels": {
+      "GST": {
+        "val": 9.000000022315817,
+        "floor": 9,
+        "certified_q": true,
+        "nvars": 7,
+        "nblks": 17
+      },
+      "B3+": {
+        "val": 9.000000058051773,
+        "floor": 9,
+        "certified_q": true,
+        "nvars": 7,
+        "nblks": 17
+      },
+      "B4+": {
+        "val": 9.000000107480604,
+        "floor": 9,
+        "certified_q": true,
+        "nvars": 12,
+        "nblks": 45
+      },
+      "LPS": {
+        "val": 9.00000001582434,
+        "floor": 9,
+        "certified_q": true,
+        "nvars": 13,
+        "nblks": 27
+      },
+      "A4+": {
+        "val": 9.000000012472409,
+        "floor": 9,
+        "certified_q": true,
+        "nvars": 13,
+        "nblks": 60
+      }
+    }
+  },
+  {
+    "q": 5,
+    "n": 6,
+    "d": 5,
+    "lb": 25,
+    "best_known_ub": 25,
+    "levels": {
+      "GST": {
+        "val": 25.0000002645342,
+        "floor": 25,
+        "certified_q": true,
+        "nvars": 7,
+        "nblks": 28
+      },
+      "B3+": {
+        "val": 25.00000118597845,
+        "floor": 25,
+        "certified_q": true,
+        "nvars": 7,
+        "nblks": 28
+      },
+      "B4+": {
+        "val": 25.00000391035343,
+        "floor": 25,
+        "certified_q": true,
+        "nvars": 33,
+        "nblks": 159
+      },
+      "LPS": {
+        "val": 25.00015672039559,
+        "floor": 25,
+        "certified_q": true,
+        "nvars": 34,
+        "nblks": 171
+      },
+      "A4+": {
+        "val": 25.00000586164795,
+        "floor": 25,
+        "certified_q": true,
+        "nvars": 34,
+        "nblks": 277
+      }
+    }
+  },
+  {
+    "q": 3,
+    "n": 7,
+    "d": 3,
+    "lb": 99,
+    "best_known_ub": 111,
+    "levels": {
+      "GST": {
+        "val": 136.8039226484538,
+        "floor": 136,
+        "certified_q": true,
+        "nvars": 59,
+        "nblks": 40
+      },
+      "B3+": {
+        "val": 135.7268874278663,
+        "floor": 135,
+        "certified_q": true,
+        "nvars": 59,
+        "nblks": 40
+      },
+      "B4+": {
+        "val": 128.68427685339023,
+        "floor": 128,
+        "certified_q": true,
+        "nvars": 2247,
+        "nblks": 312
+      },
+      "LPS": {
+        "val": 119.78237325726066,
+        "floor": 119,
+        "certified_q": true,
+        "nvars": 2248,
+        "nblks": 136
+      },
+      "A4+": {
+        "val": 119.58748477324812,
+        "floor": 119,
+        "certified_q": true,
+        "nvars": 2248,
+        "nblks": 351
+      }
+    }
+  },
+  {
+    "q": 5,
+    "n": 7,
+    "d": 5,
+    "lb": 57,
+    "best_known_ub": 87,
+    "levels": {
+      "GST": {
+        "val": 108.41074846733177,
+        "floor": 108,
+        "certified_q": true,
+        "nvars": 18,
+        "nblks": 38
+      },
+      "B3+": {
+        "val": 99.85622728128834,
+        "floor": 99,
+        "certified_q": true,
+        "nvars": 18,
+        "nblks": 38
+      },
+      "B4+": {
+        "val": 91.48480599833312,
+        "floor": 91,
+        "certified_q": true,
+        "nvars": 383,
+        "nblks": 438
+      },
+      "LPS": {
+        "val": 87.97871416183601,
+        "floor": 87,
+        "certified_q": true,
+        "nvars": 384,
+        "nblks": 320
+      },
+      "A4+": {
+        "val": 87.03868000552073,
+        "floor": 87,
+        "certified_q": true,
+        "nvars": 384,
+        "nblks": 615
+      }
+    }
+  }
+]

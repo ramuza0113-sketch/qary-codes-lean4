@@ -1,0 +1,1728 @@
+{
+  "3": [
+    {
+      "q": 3,
+      "n": 4,
+      "d": 3,
+      "lb": 9,
+      "raw_ub": 9,
+      "ub_source": "BHOS1998",
+      "closed_ub": 9,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 5,
+      "d": 3,
+      "lb": 18,
+      "raw_ub": 18,
+      "ub_source": "BHOS1998",
+      "closed_ub": 18,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 5,
+      "d": 4,
+      "lb": 6,
+      "raw_ub": 6,
+      "ub_source": "BHOS1998",
+      "closed_ub": 6,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 6,
+      "d": 3,
+      "lb": 38,
+      "raw_ub": 38,
+      "ub_source": "Ostergard2000",
+      "closed_ub": 38,
+      "closed_reason": "Ostergard2000"
+    },
+    {
+      "q": 3,
+      "n": 6,
+      "d": 4,
+      "lb": 18,
+      "raw_ub": 18,
+      "ub_source": "BHOS1998",
+      "closed_ub": 18,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 6,
+      "d": 5,
+      "lb": 4,
+      "raw_ub": 4,
+      "ub_source": "BHOS1998",
+      "closed_ub": 4,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 7,
+      "d": 3,
+      "lb": 99,
+      "raw_ub": 111,
+      "ub_source": "Ostergard2000",
+      "closed_ub": 111,
+      "closed_reason": "Ostergard2000"
+    },
+    {
+      "q": 3,
+      "n": 7,
+      "d": 4,
+      "lb": 33,
+      "raw_ub": 33,
+      "ub_source": "Ostergard1999",
+      "closed_ub": 33,
+      "closed_reason": "Ostergard1999"
+    },
+    {
+      "q": 3,
+      "n": 7,
+      "d": 5,
+      "lb": 10,
+      "raw_ub": 10,
+      "ub_source": "BHOS1998",
+      "closed_ub": 10,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 7,
+      "d": 6,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 8,
+      "d": 3,
+      "lb": 252,
+      "raw_ub": 333,
+      "ub_source": "Ostergard2000",
+      "closed_ub": 333,
+      "closed_reason": "Ostergard2000"
+    },
+    {
+      "q": 3,
+      "n": 8,
+      "d": 4,
+      "lb": 99,
+      "raw_ub": 99,
+      "ub_source": "Ostergard1999",
+      "closed_ub": 99,
+      "closed_reason": "Ostergard1999"
+    },
+    {
+      "q": 3,
+      "n": 8,
+      "d": 5,
+      "lb": 27,
+      "raw_ub": 27,
+      "ub_source": "BHOS1998",
+      "closed_ub": 27,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 8,
+      "d": 6,
+      "lb": 9,
+      "raw_ub": 9,
+      "ub_source": "BHOS1998",
+      "closed_ub": 9,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 8,
+      "d": 7,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 9,
+      "d": 3,
+      "lb": 729,
+      "raw_ub": 937,
+      "ub_source": "BHOS1998",
+      "closed_ub": 937,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 9,
+      "d": 4,
+      "lb": 243,
+      "raw_ub": 297,
+      "ub_source": "Ostergard1999",
+      "closed_ub": 297,
+      "closed_reason": "Ostergard1999"
+    },
+    {
+      "q": 3,
+      "n": 9,
+      "d": 5,
+      "lb": 81,
+      "raw_ub": 81,
+      "ub_source": "BHOS1998",
+      "closed_ub": 81,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 9,
+      "d": 6,
+      "lb": 27,
+      "raw_ub": 27,
+      "ub_source": "BHOS1998",
+      "closed_ub": 27,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 9,
+      "d": 7,
+      "lb": 6,
+      "raw_ub": 6,
+      "ub_source": "BHOS1998",
+      "closed_ub": 6,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 9,
+      "d": 8,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 10,
+      "d": 3,
+      "lb": 2187,
+      "raw_ub": 2808,
+      "ub_source": "LQS2007",
+      "closed_ub": 2808,
+      "closed_reason": "LQS2007"
+    },
+    {
+      "q": 3,
+      "n": 10,
+      "d": 4,
+      "lb": 729,
+      "raw_ub": 891,
+      "ub_source": "Ostergard1999",
+      "closed_ub": 891,
+      "closed_reason": "Ostergard1999"
+    },
+    {
+      "q": 3,
+      "n": 10,
+      "d": 5,
+      "lb": 243,
+      "raw_ub": 243,
+      "ub_source": "BHOS1998",
+      "closed_ub": 243,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 10,
+      "d": 6,
+      "lb": 81,
+      "raw_ub": 81,
+      "ub_source": "BHOS1998",
+      "closed_ub": 81,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 10,
+      "d": 7,
+      "lb": 14,
+      "raw_ub": 14,
+      "ub_source": "Kapralov2000",
+      "closed_ub": 14,
+      "closed_reason": "Kapralov2000"
+    },
+    {
+      "q": 3,
+      "n": 10,
+      "d": 8,
+      "lb": 6,
+      "raw_ub": 6,
+      "ub_source": "BHOS1998",
+      "closed_ub": 6,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 10,
+      "d": 9,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 3,
+      "lb": 6561,
+      "raw_ub": 7029,
+      "ub_source": "BHOS1998",
+      "closed_ub": 7029,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 4,
+      "lb": 1458,
+      "raw_ub": 2561,
+      "ub_source": "BHOS1998",
+      "closed_ub": 2561,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 5,
+      "lb": 729,
+      "raw_ub": 729,
+      "ub_source": "BHOS1998",
+      "closed_ub": 729,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 6,
+      "lb": 243,
+      "raw_ub": 243,
+      "ub_source": "BHOS1998",
+      "closed_ub": 243,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 7,
+      "lb": 36,
+      "raw_ub": 36,
+      "ub_source": "LH2004",
+      "closed_ub": 36,
+      "closed_reason": "LH2004"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 8,
+      "lb": 12,
+      "raw_ub": 12,
+      "ub_source": "BHOS1998",
+      "closed_ub": 12,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 9,
+      "lb": 4,
+      "raw_ub": 4,
+      "ub_source": "BHOS1998",
+      "closed_ub": 4,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 11,
+      "d": 10,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 3,
+      "lb": 19683,
+      "raw_ub": 19683,
+      "ub_source": "BHOS1998",
+      "closed_ub": 19683,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 4,
+      "lb": 4374,
+      "raw_ub": 6839,
+      "ub_source": "GST2006",
+      "closed_ub": 6839,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 5,
+      "lb": 729,
+      "raw_ub": 1557,
+      "ub_source": "GST2006",
+      "closed_ub": 1557,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 6,
+      "lb": 729,
+      "raw_ub": 729,
+      "ub_source": "BHOS1998",
+      "closed_ub": 729,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 7,
+      "lb": 60,
+      "raw_ub": 108,
+      "ub_source": "LH2004",
+      "closed_ub": 108,
+      "closed_reason": "LH2004"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 8,
+      "lb": 36,
+      "raw_ub": 36,
+      "ub_source": "BHOS1998",
+      "closed_ub": 36,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 9,
+      "lb": 9,
+      "raw_ub": 9,
+      "ub_source": "BHOS1998",
+      "closed_ub": 9,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 10,
+      "lb": 4,
+      "raw_ub": 4,
+      "ub_source": "BHOS1998",
+      "closed_ub": 4,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 12,
+      "d": 11,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 3,
+      "lb": 59049,
+      "raw_ub": 59049,
+      "ub_source": "BHOS1998",
+      "closed_ub": 59049,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 4,
+      "lb": 13122,
+      "raw_ub": 19270,
+      "ub_source": "GST2006",
+      "closed_ub": 19270,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 5,
+      "lb": 2187,
+      "raw_ub": 4078,
+      "ub_source": "GST2006",
+      "closed_ub": 4078,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 6,
+      "lb": 729,
+      "raw_ub": 1449,
+      "ub_source": "GST2006",
+      "closed_ub": 1449,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 7,
+      "lb": 162,
+      "raw_ub": 324,
+      "ub_source": "LH2004",
+      "closed_ub": 324,
+      "closed_reason": "LH2004"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 8,
+      "lb": 54,
+      "raw_ub": 95,
+      "ub_source": "GST2006",
+      "closed_ub": 95,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 9,
+      "lb": 27,
+      "raw_ub": 27,
+      "ub_source": "BHOS1998",
+      "closed_ub": 27,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 10,
+      "lb": 6,
+      "raw_ub": 6,
+      "ub_source": "BHOS1998",
+      "closed_ub": 6,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 11,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 13,
+      "d": 12,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 3,
+      "lb": 118098,
+      "raw_ub": 153527,
+      "ub_source": "BHOS1998",
+      "closed_ub": 153527,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 4,
+      "lb": 27702,
+      "raw_ub": 54774,
+      "ub_source": "GST2006",
+      "closed_ub": 54774,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 5,
+      "lb": 6561,
+      "raw_ub": 10624,
+      "ub_source": "GST2006",
+      "closed_ub": 10624,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 6,
+      "lb": 2187,
+      "raw_ub": 3660,
+      "ub_source": "GST2006",
+      "closed_ub": 3660,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 7,
+      "lb": 243,
+      "raw_ub": 805,
+      "ub_source": "GST2006",
+      "closed_ub": 805,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 8,
+      "lb": 123,
+      "raw_ub": 237,
+      "ub_source": "BHOS1998",
+      "closed_ub": 237,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 9,
+      "lb": 36,
+      "raw_ub": 62,
+      "ub_source": "GST2006",
+      "closed_ub": 62,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 10,
+      "lb": 13,
+      "raw_ub": 13,
+      "ub_source": "KO2001",
+      "closed_ub": 13,
+      "closed_reason": "KO2001"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 11,
+      "lb": 6,
+      "raw_ub": 6,
+      "ub_source": "BHOS1998",
+      "closed_ub": 6,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 12,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 14,
+      "d": 13,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 3,
+      "lb": 354294,
+      "raw_ub": 434815,
+      "ub_source": "BHOS1998",
+      "closed_ub": 434815,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 4,
+      "lb": 83106,
+      "raw_ub": 149585,
+      "ub_source": "GST2006",
+      "closed_ub": 149585,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 5,
+      "lb": 7929,
+      "raw_ub": 29213,
+      "ub_source": "GST2006",
+      "closed_ub": 29213,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 6,
+      "lb": 3321,
+      "raw_ub": 9904,
+      "ub_source": "GST2006",
+      "closed_ub": 9904,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 7,
+      "lb": 729,
+      "raw_ub": 2204,
+      "ub_source": "GST2006",
+      "closed_ub": 2204,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 8,
+      "lb": 243,
+      "raw_ub": 685,
+      "ub_source": "GST2006",
+      "closed_ub": 685,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 9,
+      "lb": 81,
+      "raw_ub": 165,
+      "ub_source": "GST2006",
+      "closed_ub": 165,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 10,
+      "lb": 31,
+      "raw_ub": 39,
+      "ub_source": "KO2001",
+      "closed_ub": 39,
+      "closed_reason": "KO2001"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 11,
+      "lb": 10,
+      "raw_ub": 10,
+      "ub_source": "BHOS1998",
+      "closed_ub": 10,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 12,
+      "lb": 6,
+      "raw_ub": 6,
+      "ub_source": "BHOS1998",
+      "closed_ub": 6,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 13,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 15,
+      "d": 14,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 3,
+      "lb": 1062882,
+      "raw_ub": 1240029,
+      "ub_source": "BGS2014",
+      "closed_ub": 1240029,
+      "closed_reason": "BGS2014"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 4,
+      "lb": 216513,
+      "raw_ub": 424001,
+      "ub_source": "GST2006",
+      "closed_ub": 424001,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 5,
+      "lb": 19683,
+      "raw_ub": 77217,
+      "ub_source": "BHOS1998",
+      "closed_ub": 77217,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 6,
+      "lb": 6561,
+      "raw_ub": 27356,
+      "ub_source": "GST2006",
+      "closed_ub": 27356,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 7,
+      "lb": 1458,
+      "raw_ub": 6235,
+      "ub_source": "GST2006",
+      "closed_ub": 6235,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 8,
+      "lb": 486,
+      "raw_ub": 1923,
+      "ub_source": "GST2006",
+      "closed_ub": 1923,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 9,
+      "lb": 243,
+      "raw_ub": 451,
+      "ub_source": "BHOS1998",
+      "closed_ub": 451,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 10,
+      "lb": 54,
+      "raw_ub": 114,
+      "ub_source": "GST2006",
+      "closed_ub": 114,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 11,
+      "lb": 27,
+      "raw_ub": 27,
+      "ub_source": "Pearse2026",
+      "closed_ub": 27,
+      "closed_reason": "Pearse2026"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 12,
+      "lb": 9,
+      "raw_ub": 9,
+      "ub_source": "BHOS1998",
+      "closed_ub": 9,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 13,
+      "lb": 4,
+      "raw_ub": 4,
+      "ub_source": "BHOS1998",
+      "closed_ub": 4,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 14,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    },
+    {
+      "q": 3,
+      "n": 16,
+      "d": 15,
+      "lb": 3,
+      "raw_ub": 3,
+      "ub_source": "BHOS1998",
+      "closed_ub": 3,
+      "closed_reason": "BHOS1998"
+    }
+  ],
+  "4": [
+    {
+      "q": 4,
+      "n": 4,
+      "d": 3,
+      "lb": 16,
+      "raw_ub": 16,
+      "ub_source": "BBKO2001",
+      "closed_ub": 16,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 5,
+      "d": 3,
+      "lb": 64,
+      "raw_ub": 64,
+      "ub_source": "BBKO2001",
+      "closed_ub": 64,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 5,
+      "d": 4,
+      "lb": 16,
+      "raw_ub": 16,
+      "ub_source": "BBKO2001",
+      "closed_ub": 16,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 6,
+      "d": 3,
+      "lb": 164,
+      "raw_ub": 176,
+      "ub_source": "LPS2017",
+      "closed_ub": 176,
+      "closed_reason": "LPS2017"
+    },
+    {
+      "q": 4,
+      "n": 6,
+      "d": 4,
+      "lb": 64,
+      "raw_ub": 64,
+      "ub_source": "BBKO2001",
+      "closed_ub": 64,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 6,
+      "d": 5,
+      "lb": 9,
+      "raw_ub": 9,
+      "ub_source": "BBKO2001",
+      "closed_ub": 9,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 7,
+      "d": 3,
+      "lb": 512,
+      "raw_ub": 596,
+      "ub_source": "LPS2017",
+      "closed_ub": 596,
+      "closed_reason": "LPS2017"
+    },
+    {
+      "q": 4,
+      "n": 7,
+      "d": 4,
+      "lb": 128,
+      "raw_ub": 155,
+      "ub_source": "LPS2017",
+      "closed_ub": 155,
+      "closed_reason": "LPS2017"
+    },
+    {
+      "q": 4,
+      "n": 7,
+      "d": 5,
+      "lb": 32,
+      "raw_ub": 32,
+      "ub_source": "BBKO2001",
+      "closed_ub": 32,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 7,
+      "d": 6,
+      "lb": 8,
+      "raw_ub": 8,
+      "ub_source": "BBKO2001",
+      "closed_ub": 8,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 8,
+      "d": 3,
+      "lb": 2048,
+      "raw_ub": 2340,
+      "ub_source": "BBKO2001",
+      "closed_ub": 2340,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 8,
+      "d": 4,
+      "lb": 352,
+      "raw_ub": 596,
+      "ub_source": "BBKO2001",
+      "closed_ub": 596,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 8,
+      "d": 5,
+      "lb": 76,
+      "raw_ub": 128,
+      "ub_source": "BBKO2001",
+      "closed_ub": 128,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 8,
+      "d": 6,
+      "lb": 32,
+      "raw_ub": 32,
+      "ub_source": "BBKO2001",
+      "closed_ub": 32,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 8,
+      "d": 7,
+      "lb": 5,
+      "raw_ub": 5,
+      "ub_source": "BBKO2001",
+      "closed_ub": 5,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 9,
+      "d": 3,
+      "lb": 8192,
+      "raw_ub": 9344,
+      "ub_source": "LQS2007",
+      "closed_ub": 9344,
+      "closed_reason": "LQS2007"
+    },
+    {
+      "q": 4,
+      "n": 9,
+      "d": 4,
+      "lb": 1152,
+      "raw_ub": 2314,
+      "ub_source": "GST2006",
+      "closed_ub": 2314,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 4,
+      "n": 9,
+      "d": 5,
+      "lb": 256,
+      "raw_ub": 512,
+      "ub_source": "BBKO2001",
+      "closed_ub": 512,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 9,
+      "d": 6,
+      "lb": 76,
+      "raw_ub": 120,
+      "ub_source": "Polak2016",
+      "closed_ub": 120,
+      "closed_reason": "Polak2016"
+    },
+    {
+      "q": 4,
+      "n": 9,
+      "d": 7,
+      "lb": 18,
+      "raw_ub": 18,
+      "ub_source": "KK2026",
+      "closed_ub": 18,
+      "closed_reason": "KK2026"
+    },
+    {
+      "q": 4,
+      "n": 9,
+      "d": 8,
+      "lb": 5,
+      "raw_ub": 5,
+      "ub_source": "BBKO2001",
+      "closed_ub": 5,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 10,
+      "d": 3,
+      "lb": 24576,
+      "raw_ub": 30427,
+      "ub_source": "BBKO2001",
+      "closed_ub": 30427,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 10,
+      "d": 4,
+      "lb": 4192,
+      "raw_ub": 8951,
+      "ub_source": "GST2006",
+      "closed_ub": 8951,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 4,
+      "n": 10,
+      "d": 5,
+      "lb": 1024,
+      "raw_ub": 2045,
+      "ub_source": "GST2006",
+      "closed_ub": 2045,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 4,
+      "n": 10,
+      "d": 6,
+      "lb": 256,
+      "raw_ub": 480,
+      "ub_source": "BBKO2001",
+      "closed_ub": 480,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 10,
+      "d": 7,
+      "lb": 48,
+      "raw_ub": 80,
+      "ub_source": "BBKO2001",
+      "closed_ub": 72,
+      "closed_reason": "4*A_4(9,7)"
+    },
+    {
+      "q": 4,
+      "n": 10,
+      "d": 8,
+      "lb": 16,
+      "raw_ub": 16,
+      "ub_source": "BBKO2001",
+      "closed_ub": 16,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 10,
+      "d": 9,
+      "lb": 5,
+      "raw_ub": 5,
+      "ub_source": "BBKO2001",
+      "closed_ub": 5,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 3,
+      "lb": 77056,
+      "raw_ub": 109226,
+      "ub_source": "BBKO2001",
+      "closed_ub": 109226,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 4,
+      "lb": 16384,
+      "raw_ub": 30427,
+      "ub_source": "BBKO2001",
+      "closed_ub": 30427,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 5,
+      "lb": 4096,
+      "raw_ub": 6241,
+      "ub_source": "BBKO2001",
+      "closed_ub": 6241,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 6,
+      "lb": 1024,
+      "raw_ub": 1780,
+      "ub_source": "GST2006",
+      "closed_ub": 1780,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 7,
+      "lb": 145,
+      "raw_ub": 320,
+      "ub_source": "BBKO2001",
+      "closed_ub": 288,
+      "closed_reason": "4*A_4(10,7)"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 8,
+      "lb": 48,
+      "raw_ub": 60,
+      "ub_source": "Polak2016",
+      "closed_ub": 60,
+      "closed_reason": "Polak2016"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 9,
+      "lb": 12,
+      "raw_ub": 12,
+      "ub_source": "BBKO2001",
+      "closed_ub": 12,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 11,
+      "d": 10,
+      "lb": 4,
+      "raw_ub": 4,
+      "ub_source": "BBKO2001",
+      "closed_ub": 4,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 3,
+      "lb": 262144,
+      "raw_ub": 419430,
+      "ub_source": "BBKO2001",
+      "closed_ub": 419430,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 4,
+      "lb": 65536,
+      "raw_ub": 109226,
+      "ub_source": "BBKO2001",
+      "closed_ub": 109226,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 5,
+      "lb": 8192,
+      "raw_ub": 20852,
+      "ub_source": "BBKO2001",
+      "closed_ub": 20852,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 6,
+      "lb": 4096,
+      "raw_ub": 5864,
+      "ub_source": "GST2006",
+      "closed_ub": 5864,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 7,
+      "lb": 384,
+      "raw_ub": 1167,
+      "ub_source": "GST2006",
+      "closed_ub": 1152,
+      "closed_reason": "4*A_4(11,7)"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 8,
+      "lb": 145,
+      "raw_ub": 240,
+      "ub_source": "BBKO2001",
+      "closed_ub": 240,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 9,
+      "lb": 48,
+      "raw_ub": 48,
+      "ub_source": "BBKO2001",
+      "closed_ub": 48,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 10,
+      "lb": 9,
+      "raw_ub": 9,
+      "ub_source": "BBKO2001",
+      "closed_ub": 9,
+      "closed_reason": "BBKO2001"
+    },
+    {
+      "q": 4,
+      "n": 12,
+      "d": 11,
+      "lb": 4,
+      "raw_ub": 4,
+      "ub_source": "BBKO2001",
+      "closed_ub": 4,
+      "closed_reason": "BBKO2001"
+    }
+  ],
+  "5": [
+    {
+      "q": 5,
+      "n": 4,
+      "d": 3,
+      "lb": 25,
+      "raw_ub": 25,
+      "ub_source": "BO2001",
+      "closed_ub": 25,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 5,
+      "d": 3,
+      "lb": 125,
+      "raw_ub": 125,
+      "ub_source": "BO2001",
+      "closed_ub": 125,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 5,
+      "d": 4,
+      "lb": 25,
+      "raw_ub": 25,
+      "ub_source": "BO2001",
+      "closed_ub": 25,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 6,
+      "d": 3,
+      "lb": 625,
+      "raw_ub": 625,
+      "ub_source": "BO2001",
+      "closed_ub": 625,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 6,
+      "d": 4,
+      "lb": 125,
+      "raw_ub": 125,
+      "ub_source": "BO2001",
+      "closed_ub": 125,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 6,
+      "d": 5,
+      "lb": 25,
+      "raw_ub": 25,
+      "ub_source": "BO2001",
+      "closed_ub": 25,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 7,
+      "d": 3,
+      "lb": 1601,
+      "raw_ub": 2291,
+      "ub_source": "BO2001",
+      "closed_ub": 2291,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 7,
+      "d": 4,
+      "lb": 263,
+      "raw_ub": 489,
+      "ub_source": "LPS2017",
+      "closed_ub": 489,
+      "closed_reason": "LPS2017"
+    },
+    {
+      "q": 5,
+      "n": 7,
+      "d": 5,
+      "lb": 57,
+      "raw_ub": 87,
+      "ub_source": "LPS2017",
+      "closed_ub": 87,
+      "closed_reason": "LPS2017"
+    },
+    {
+      "q": 5,
+      "n": 7,
+      "d": 6,
+      "lb": 15,
+      "raw_ub": 15,
+      "ub_source": "BO2001",
+      "closed_ub": 15,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 8,
+      "d": 3,
+      "lb": 7985,
+      "raw_ub": 9672,
+      "ub_source": "BO2001",
+      "closed_ub": 9672,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 8,
+      "d": 4,
+      "lb": 1225,
+      "raw_ub": 2291,
+      "ub_source": "BO2001",
+      "closed_ub": 2291,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 8,
+      "d": 5,
+      "lb": 257,
+      "raw_ub": 435,
+      "ub_source": "BO2001",
+      "closed_ub": 435,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 8,
+      "d": 6,
+      "lb": 50,
+      "raw_ub": 65,
+      "ub_source": "Polak2016",
+      "closed_ub": 65,
+      "closed_reason": "Polak2016"
+    },
+    {
+      "q": 5,
+      "n": 8,
+      "d": 7,
+      "lb": 10,
+      "raw_ub": 10,
+      "ub_source": "BO2001",
+      "closed_ub": 10,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 9,
+      "d": 3,
+      "lb": 31040,
+      "raw_ub": 44642,
+      "ub_source": "BO2001",
+      "closed_ub": 44642,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 9,
+      "d": 4,
+      "lb": 4500,
+      "raw_ub": 9672,
+      "ub_source": "BO2001",
+      "closed_ub": 9672,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 9,
+      "d": 5,
+      "lb": 905,
+      "raw_ub": 2152,
+      "ub_source": "GST2006",
+      "closed_ub": 2152,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 5,
+      "n": 9,
+      "d": 6,
+      "lb": 166,
+      "raw_ub": 325,
+      "ub_source": "BO2001",
+      "closed_ub": 325,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 9,
+      "d": 7,
+      "lb": 50,
+      "raw_ub": 50,
+      "ub_source": "BO2001",
+      "closed_ub": 50,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 9,
+      "d": 8,
+      "lb": 10,
+      "raw_ub": 10,
+      "ub_source": "BO2001",
+      "closed_ub": 10,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 10,
+      "d": 3,
+      "lb": 125000,
+      "raw_ub": 217013,
+      "ub_source": "BO2001",
+      "closed_ub": 217013,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 10,
+      "d": 4,
+      "lb": 18750,
+      "raw_ub": 44642,
+      "ub_source": "BO2001",
+      "closed_ub": 44642,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 10,
+      "d": 5,
+      "lb": 3125,
+      "raw_ub": 9559,
+      "ub_source": "GST2006",
+      "closed_ub": 9559,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 5,
+      "n": 10,
+      "d": 6,
+      "lb": 625,
+      "raw_ub": 1625,
+      "ub_source": "BO2001",
+      "closed_ub": 1625,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 10,
+      "d": 7,
+      "lb": 125,
+      "raw_ub": 250,
+      "ub_source": "BO2001",
+      "closed_ub": 250,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 10,
+      "d": 8,
+      "lb": 50,
+      "raw_ub": 50,
+      "ub_source": "BO2001",
+      "closed_ub": 50,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 10,
+      "d": 9,
+      "lb": 7,
+      "raw_ub": 7,
+      "ub_source": "BO2001",
+      "closed_ub": 7,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 3,
+      "lb": 468750,
+      "raw_ub": 1085053,
+      "ub_source": "LQS2007",
+      "closed_ub": 1085053,
+      "closed_reason": "LQS2007"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 4,
+      "lb": 78125,
+      "raw_ub": 217013,
+      "ub_source": "BO2001",
+      "closed_ub": 217013,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 5,
+      "lb": 15625,
+      "raw_ub": 44379,
+      "ub_source": "GST2006",
+      "closed_ub": 44379,
+      "closed_reason": "GST2006"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 6,
+      "lb": 3125,
+      "raw_ub": 8125,
+      "ub_source": "BO2001",
+      "closed_ub": 8125,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 7,
+      "lb": 625,
+      "raw_ub": 1250,
+      "ub_source": "BO2001",
+      "closed_ub": 1250,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 8,
+      "lb": 125,
+      "raw_ub": 250,
+      "ub_source": "BO2001",
+      "closed_ub": 250,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 9,
+      "lb": 25,
+      "raw_ub": 35,
+      "ub_source": "BO2001",
+      "closed_ub": 35,
+      "closed_reason": "BO2001"
+    },
+    {
+      "q": 5,
+      "n": 11,
+      "d": 10,
+      "lb": 6,
+      "raw_ub": 6,
+      "ub_source": "BO2001",
+      "closed_ub": 6,
+      "closed_reason": "BO2001"
+    }
+  ]
+}

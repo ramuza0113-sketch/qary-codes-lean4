@@ -1,0 +1,38 @@
+name: Lean 4 Kernel & Zero-Float Rational Certificate CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify All 8 Primitive Exact Rational Certificates (Zero Float, Zero External Deps)
+        run: python verify_all_certificates.py
+
+      - name: Install elan and Build Lean 4 Formalization (134 Declarations, 0 sorry, 0 native_decide)
+        uses: leanprover/lean-action@v1
+        with:
+          project-root: lean4
+          auto-config: false
+          use-github-cache: true
+
+      - name: Audit Axioms Across All 134 Lean 4 Declarations
+        working-directory: lean4
+        run: |
+          ~/.elan/bin/lake env lean scripts/verify_axioms.lean > axioms_out.txt
+          cat axioms_out.txt
+          if grep -E "sorryAx|ofReduceBool" axioms_out.txt; then
+            echo "ERROR: Forbidden axiom detected!"
+            exit 1
+          fi

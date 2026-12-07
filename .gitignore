@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+lean4/.lake/
+literature/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+paper/Cover_Letter.*
+*.npy
+results_stageA_b3plus.json
+results_stageB_4word.json
+results_lower_search.json
+results_coset_gpu.json
